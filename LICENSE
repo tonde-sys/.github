@@ -1,7 +1,15 @@
-Copyright (c) 2026 TONDE (tonde-sys). All Rights Reserved.
+Copyright (c) 2026 TONDE. All Rights Reserved.
 
-PROPRIETARY AND CONFIDENTIAL
+PROPRIETARY LICENSE
 
-Unauthorized copying, modification, distribution, sublicensing, or commercial
-use of this software, via any medium, is strictly prohibited without the prior
-written permission of the copyright holder.
+This software and its associated documentation, source code, designs, and
+configurations (the "Software") are proprietary to TONDE and protected by
+applicable copyright and intellectual property laws.
+
+Unauthorized copying, modification, distribution, sublicensing, public
+display, hosting as a service, or commercial use of the Software, in whole or
+in part, by any means or medium, is strictly prohibited without the prior
+written permission of the rights holder.
+
+Third-party libraries or components included in this repository remain governed
+by their respective licenses.
